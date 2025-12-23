@@ -1,0 +1,9 @@
+[submodule "JavaCourseWorkDesktop"]
+	path = JavaCourseWorkDesktop
+	url = https://github.com/flexnocringe/Java-Course-Work-Food-Delivery-System.git
+[submodule "JavaCourseWorkSpringBoot"]
+	path = JavaCourseWorkSpringBoot
+	url = https://github.com/flexnocringe/Java-Course-Work-Food-Delivery-System-Spring-Boot.git
+[submodule "JavaCourseWorkAndroid"]
+	path = JavaCourseWorkAndroid
+	url = https://github.com/flexnocringe/Java-Course-Work-Food-Delivery-System-Android.git
